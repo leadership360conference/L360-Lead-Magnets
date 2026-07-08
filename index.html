@@ -11,6 +11,7 @@
       publicKey:  "98dHUGbnhOtRyoGfv",
       serviceID:  "service_pwyo5nn",
       templateID: "template_p5pq8uh"
+
     },
     pdfLinks: {
       "five-year-mark": "https://drive.google.com/file/d/1VS6lAaGCbOvDmQSZZ04bLEfXoEfkjhQL/view?usp=drive_link",
@@ -18,6 +19,7 @@
       "beyond-grant":   "https://drive.google.com/file/d/1kPB-d1tWWTFLn4c825Fp7B4PNrO9NZ9j/view?usp=drive_link",
       "good-grades":    "https://drive.google.com/file/d/1t61mIlYvwlMVEnkhP2H2TptRLSbgwE5B/view?usp=drive_link",
       "mentor":         "https://drive.google.com/file/d/11kuF0ZTfjHd4phe3HxG4amga2QK2NwPq/view?usp=drive_link"
+
     },
     conference: {
       dates:    "21st & 22nd August 2026",
@@ -26,12 +28,12 @@
       register: "https://leadership360conference.github.io/L360-Waiting-List"
     }
   };
-<\/script>
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"><\/script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
 <style>
 :root {
@@ -47,111 +49,101 @@
   --purple:    #6E4FA3;
   --gold:      #F6C453;
 }
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body { font-family: 'Work Sans', sans-serif; background: var(--cream); color: var(--ink); min-height: 100vh; -webkit-font-smoothing: antialiased; }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Work Sans',sans-serif;background:var(--cream);color:var(--ink);min-height:100vh;-webkit-font-smoothing:antialiased;}
 
-.nav { position: sticky; top: 0; z-index: 100; background: var(--cream); border-bottom: 1.5px solid var(--border); padding: 0 48px; height: 64px; display: flex; justify-content: space-between; align-items: center; }
-.nav-logo { display: flex; align-items: center; gap: 10px; }
-.nav-logo-mark { width: 36px; height: 36px; background: var(--green); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-family: 'Archivo Black', sans-serif; font-size: 14px; color: #fff; letter-spacing: -0.5px; }
-.nav-brand { font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--green-dk); }
-.nav-date { font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+/* NAV */
+.nav{position:sticky;top:0;z-index:100;background:var(--cream);border-bottom:1.5px solid var(--border);padding:0 48px;height:64px;display:flex;justify-content:space-between;align-items:center;}
+.nav-logo{display:flex;align-items:center;gap:10px;}
+.nav-logo-mark{width:36px;height:36px;background:var(--green);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:'Archivo Black',sans-serif;font-size:14px;color:#fff;}
+.nav-brand{font-family:'Space Mono',monospace;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--green-dk);}
+.nav-date{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);}
 
-.hero { padding: 80px 48px 48px; max-width: 960px; margin: 0 auto; text-align: center; }
-.hero-tag { display: inline-flex; align-items: center; gap: 8px; background: #E8F0EB; border: 1.5px solid var(--border); border-radius: 40px; padding: 8px 20px; font-family: 'Space Mono', monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--green-dk); margin-bottom: 32px; }
-.hero-tag .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--orange); }
-.hero-title { font-family: 'Archivo Black', sans-serif; font-size: clamp(36px, 5.5vw, 64px); line-height: 1.06; letter-spacing: -1.5px; color: var(--ink); margin-bottom: 24px; text-transform: uppercase; }
-.hero-title em { font-style: normal; color: var(--green); border-bottom: 5px solid var(--orange); padding-bottom: 2px; }
-.hero-body { font-size: clamp(15px, 2vw, 18px); line-height: 1.75; color: #3D4D42; max-width: 600px; margin: 0 auto 14px; }
-.hero-hint { font-size: 14px; color: var(--muted); font-style: italic; }
+/* HERO */
+.hero{padding:80px 48px 48px;max-width:960px;margin:0 auto;text-align:center;}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:#E8F0EB;border:1.5px solid var(--border);border-radius:40px;padding:8px 20px;font-family:'Space Mono',monospace;font-size:10.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--green-dk);margin-bottom:32px;}
+.hero-tag .dot{width:7px;height:7px;border-radius:50%;background:var(--orange);display:inline-block;}
+.hero-title{font-family:'Archivo Black',sans-serif;font-size:clamp(36px,5.5vw,64px);line-height:1.06;letter-spacing:-1.5px;color:var(--ink);margin-bottom:24px;text-transform:uppercase;}
+.hero-title em{font-style:normal;color:var(--green);border-bottom:5px solid var(--orange);padding-bottom:2px;}
+.hero-body{font-size:clamp(15px,2vw,18px);line-height:1.75;color:#3D4D42;max-width:600px;margin:0 auto 14px;}
+.hero-hint{font-size:14px;color:var(--muted);font-style:italic;}
+.wave-divider{max-width:120px;height:4px;background:var(--orange);border-radius:2px;margin:32px auto 52px;}
 
-.wave-divider { max-width: 120px; height: 4px; background: var(--orange); border-radius: 2px; margin: 32px auto 52px; }
+/* GRID */
+.grid-wrap{max-width:1080px;margin:0 auto;padding:0 32px 72px;}
+.grid-label{font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);text-align:center;margin-bottom:40px;}
+.magnet-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.magnet-grid .card:nth-child(4){grid-column:1/2;}
+.magnet-grid .card:nth-child(5){grid-column:2/3;}
 
-.grid-wrap { max-width: 1080px; margin: 0 auto; padding: 0 32px 72px; }
-.grid-label { font-family: 'Space Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); text-align: center; margin-bottom: 40px; }
+/* CARD */
+.card{background:#fff;border:2px solid var(--border);border-radius:20px;padding:28px 26px 24px;cursor:pointer;transition:all .2s ease;display:flex;flex-direction:column;position:relative;outline:none;user-select:none;}
+.card:hover{border-color:var(--green);box-shadow:0 8px 30px rgba(27,115,64,.10);transform:translateY(-4px);background:var(--soft);}
+.card.active{border-color:var(--green);border-width:2.5px;box-shadow:0 10px 40px rgba(27,115,64,.16);background:var(--soft);}
+.card.active::before{content:'✓';position:absolute;top:-13px;right:20px;width:28px;height:28px;background:var(--green);color:#fff;border-radius:50%;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;}
+.card-num{position:absolute;top:22px;right:20px;font-family:'Archivo Black',sans-serif;font-size:44px;line-height:1;color:var(--border);letter-spacing:-2px;pointer-events:none;transition:color .2s;}
+.card:hover .card-num,.card.active .card-num{color:rgba(27,115,64,.09);}
+.card-track{font-family:'Space Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;display:inline-block;padding:5px 11px;border-radius:4px;margin-bottom:16px;align-self:flex-start;}
+.t-biz{background:#E1EEE8;color:var(--green-dk);}
+.t-org{background:#EDE8F5;color:var(--purple);}
+.t-pro{background:#FDE9DC;color:#9E3A08;}
+.card-title{font-family:'Archivo Black',sans-serif;font-size:18px;letter-spacing:-0.3px;color:var(--ink);line-height:1.18;margin-bottom:12px;max-width:82%;}
+.card-pain{font-size:13.5px;line-height:1.64;color:#3D4D42;flex:1;margin-bottom:22px;}
+.card-pain strong{color:var(--ink);font-weight:600;}
+.card-cta{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:var(--green);background:none;border:none;cursor:pointer;padding:0;transition:gap .15s;}
+.card:hover .card-cta,.card.active .card-cta{gap:14px;}
 
-.magnet-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.magnet-grid .card:nth-child(4) { grid-column: 1 / 2; }
-.magnet-grid .card:nth-child(5) { grid-column: 2 / 3; }
+/* FORM */
+.form-wrap{max-width:680px;margin:0 auto 100px;padding:0 32px;opacity:0;transform:translateY(28px);transition:opacity .45s ease,transform .45s ease;pointer-events:none;}
+.form-wrap.show{opacity:1;transform:translateY(0);pointer-events:all;}
+.form-card{background:var(--green-dk);border-radius:22px;padding:52px 52px 44px;color:var(--cream);}
+.form-eyebrow{font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:10px;}
+.form-title{font-family:'Archivo Black',sans-serif;font-size:clamp(22px,3vw,30px);line-height:1.15;color:#fff;margin-bottom:10px;letter-spacing:-0.5px;}
+.form-magnet-name{color:var(--gold);display:block;}
+.form-sub{font-size:14.5px;color:rgba(255,252,246,.68);line-height:1.62;margin-bottom:36px;}
+.field{margin-bottom:18px;}
+.field label{display:block;font-family:'Space Mono',monospace;font-size:10.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,252,246,.72);margin-bottom:8px;}
+.field input{width:100%;padding:15px 18px;background:rgba(255,255,255,.09);border:1.5px solid rgba(255,255,255,.18);border-radius:10px;font-family:'Work Sans',sans-serif;font-size:15px;color:#fff;outline:none;transition:border-color .2s,background .2s;}
+.field input::placeholder{color:rgba(255,252,246,.3);}
+.field input:focus{border-color:var(--gold);background:rgba(255,255,255,.14);}
+.err{font-size:12px;color:#FF9A9A;margin-top:5px;display:none;}
+.err.show{display:block;}
+.submit-btn{width:100%;margin-top:8px;padding:18px;background:var(--orange);color:#fff;border:none;border-radius:12px;font-family:'Archivo Black',sans-serif;font-size:17px;text-transform:uppercase;letter-spacing:-0.3px;cursor:pointer;transition:background .2s,transform .15s;}
+.submit-btn:hover:not(:disabled){background:var(--orange-dk);transform:translateY(-2px);}
+.submit-btn:disabled{opacity:.55;cursor:not-allowed;}
+.privacy{font-size:12px;color:rgba(255,252,246,.38);text-align:center;margin-top:14px;line-height:1.6;}
+.form-error{background:rgba(255,100,100,.12);border:1px solid rgba(255,100,100,.3);border-radius:8px;padding:12px 16px;font-size:13px;color:#FFB0B0;margin-bottom:16px;display:none;}
+.form-error.show{display:block;}
 
-.card { background: #fff; border: 2px solid var(--border); border-radius: 20px; padding: 28px 26px 24px; cursor: pointer; transition: all 0.2s ease; display: flex; flex-direction: column; position: relative; outline: none; user-select: none; }
-.card:hover { border-color: var(--green); box-shadow: 0 8px 30px rgba(27,115,64,.10); transform: translateY(-4px); background: var(--soft); }
-.card.active { border-color: var(--green); border-width: 2.5px; box-shadow: 0 10px 40px rgba(27,115,64,.16); background: var(--soft); }
-.card.active::before { content: '✓'; position: absolute; top: -13px; right: 20px; width: 28px; height: 28px; background: var(--green); color: #fff; border-radius: 50%; font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+/* SUCCESS */
+.success-card{display:none;background:var(--green-dk);border-radius:22px;padding:56px 52px;text-align:center;color:var(--cream);}
+.success-card.show{display:block;}
+.success-icon{font-size:56px;margin-bottom:20px;}
+.success-title{font-family:'Archivo Black',sans-serif;font-size:28px;color:#fff;margin-bottom:12px;letter-spacing:-0.5px;}
+.success-body{font-size:15px;color:rgba(255,252,246,.72);line-height:1.7;margin:0 auto 32px;max-width:440px;}
+.success-dl{display:inline-block;background:var(--orange);color:#fff;font-family:'Work Sans',sans-serif;font-weight:700;font-size:14.5px;padding:15px 34px;border-radius:10px;text-decoration:none;margin-bottom:16px;transition:background .2s;}
+.success-dl:hover{background:var(--orange-dk);}
+.success-reg{display:block;color:var(--gold);font-size:14px;margin-top:12px;text-underline-offset:3px;text-decoration:underline;cursor:pointer;}
 
-.card-num { position: absolute; top: 22px; right: 20px; font-family: 'Archivo Black', sans-serif; font-size: 44px; line-height: 1; color: var(--border); letter-spacing: -2px; pointer-events: none; transition: color 0.2s; }
-.card:hover .card-num, .card.active .card-num { color: rgba(27,115,64,.09); }
+/* CONFERENCE STRIP */
+.conf-strip{background:var(--green);color:var(--cream);padding:40px 48px;text-align:center;}
+.conf-strip-label{font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,252,246,.5);margin-bottom:12px;}
+.conf-strip-title{font-family:'Archivo Black',sans-serif;font-size:clamp(20px,3vw,32px);letter-spacing:-0.5px;margin-bottom:6px;}
+.conf-strip-dates{font-family:'Archivo Black',sans-serif;font-size:clamp(18px,2.5vw,28px);color:var(--gold);margin-bottom:8px;}
+.conf-strip-venue{font-size:14.5px;color:rgba(255,252,246,.6);}
+.conf-strip-venue span{color:rgba(255,252,246,.9);font-weight:600;}
 
-.card-track { font-family: 'Space Mono', monospace; font-size: 9.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; display: inline-block; padding: 5px 11px; border-radius: 4px; margin-bottom: 16px; align-self: flex-start; }
-.t-biz { background: #E1EEE8; color: var(--green-dk); }
-.t-org { background: #EDE8F5; color: var(--purple); }
-.t-pro { background: #FDE9DC; color: #9E3A08; }
+/* FOOTER */
+.footer{border-top:1.5px solid var(--border);padding:28px 48px;display:flex;justify-content:space-between;align-items:center;}
+.footer-brand{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);}
+.footer-email{font-size:13px;color:var(--muted);}
+.footer-email a{color:var(--green);text-decoration:none;}
 
-.card-title { font-family: 'Archivo Black', sans-serif; font-size: 18px; letter-spacing: -0.3px; color: var(--ink); line-height: 1.18; margin-bottom: 12px; max-width: 82%; }
-.card-pain { font-size: 13.5px; line-height: 1.64; color: #3D4D42; flex: 1; margin-bottom: 22px; }
-.card-pain strong { color: var(--ink); font-weight: 600; }
-.card-cta { display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 700; color: var(--green); background: none; border: none; cursor: pointer; padding: 0; transition: gap 0.15s; }
-.card:hover .card-cta, .card.active .card-cta { gap: 14px; }
-
-.form-wrap { max-width: 680px; margin: 0 auto 100px; padding: 0 32px; opacity: 0; transform: translateY(28px); transition: opacity 0.45s ease, transform 0.45s ease; pointer-events: none; }
-.form-wrap.show { opacity: 1; transform: translateY(0); pointer-events: all; }
-
-.form-card { background: var(--green-dk); border-radius: 22px; padding: 52px 52px 44px; color: var(--cream); }
-.form-eyebrow { font-family: 'Space Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
-.form-title { font-family: 'Archivo Black', sans-serif; font-size: clamp(22px, 3vw, 30px); line-height: 1.15; color: #fff; margin-bottom: 10px; letter-spacing: -0.5px; }
-.form-magnet-name { color: var(--gold); display: block; }
-.form-sub { font-size: 14.5px; color: rgba(255,252,246,.68); line-height: 1.62; margin-bottom: 36px; }
-.field { margin-bottom: 18px; }
-.field label { display: block; font-family: 'Space Mono', monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,252,246,.72); margin-bottom: 8px; }
-.field input { width: 100%; padding: 15px 18px; background: rgba(255,255,255,.09); border: 1.5px solid rgba(255,255,255,.18); border-radius: 10px; font-family: 'Work Sans', sans-serif; font-size: 15px; color: #fff; outline: none; transition: border-color .2s, background .2s; }
-.field input::placeholder { color: rgba(255,252,246,.3); }
-.field input:focus { border-color: var(--gold); background: rgba(255,255,255,.14); }
-.err { font-size: 12px; color: #FF9A9A; margin-top: 5px; display: none; }
-.err.show { display: block; }
-.submit-btn { width: 100%; margin-top: 8px; padding: 18px; background: var(--orange); color: #fff; border: none; border-radius: 12px; font-family: 'Archivo Black', sans-serif; font-size: 17px; text-transform: uppercase; letter-spacing: -0.3px; cursor: pointer; transition: background .2s, transform .15s; }
-.submit-btn:hover:not(:disabled) { background: var(--orange-dk); transform: translateY(-2px); }
-.submit-btn:disabled { opacity: .55; cursor: not-allowed; }
-.privacy { font-size: 12px; color: rgba(255,252,246,.38); text-align: center; margin-top: 14px; line-height: 1.6; }
-.form-error { background: rgba(255,100,100,.12); border: 1px solid rgba(255,100,100,.3); border-radius: 8px; padding: 12px 16px; font-size: 13px; color: #FFB0B0; margin-bottom: 16px; display: none; }
-.form-error.show { display: block; }
-
-.success-card { display: none; background: var(--green-dk); border-radius: 22px; padding: 56px 52px; text-align: center; color: var(--cream); }
-.success-card.show { display: block; }
-.success-icon { font-size: 56px; margin-bottom: 20px; }
-.success-title { font-family: 'Archivo Black', sans-serif; font-size: 28px; color: #fff; margin-bottom: 12px; letter-spacing: -0.5px; }
-.success-body { font-size: 15px; color: rgba(255,252,246,.72); line-height: 1.7; margin: 0 auto 32px; max-width: 440px; }
-.success-dl { display: inline-block; background: var(--orange); color: #fff; font-family: 'Work Sans', sans-serif; font-weight: 700; font-size: 14.5px; padding: 15px 34px; border-radius: 10px; text-decoration: none; margin-bottom: 16px; transition: background .2s; }
-.success-dl:hover { background: var(--orange-dk); }
-.success-reg { display: block; color: var(--gold); font-size: 14px; margin-top: 12px; text-underline-offset: 3px; text-decoration: underline; cursor: pointer; }
-
-.conf-strip { background: var(--green); color: var(--cream); padding: 40px 48px; text-align: center; }
-.conf-strip-label { font-family: 'Space Mono', monospace; font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,252,246,.5); margin-bottom: 12px; }
-.conf-strip-title { font-family: 'Archivo Black', sans-serif; font-size: clamp(20px, 3vw, 32px); letter-spacing: -0.5px; margin-bottom: 6px; }
-.conf-strip-dates { font-family: 'Archivo Black', sans-serif; font-size: clamp(18px, 2.5vw, 28px); color: var(--gold); margin-bottom: 8px; }
-.conf-strip-venue { font-size: 14.5px; color: rgba(255,252,246,.6); }
-.conf-strip-venue span { color: rgba(255,252,246,.9); font-weight: 600; }
-
-.footer { border-top: 1.5px solid var(--border); padding: 28px 48px; display: flex; justify-content: space-between; align-items: center; }
-.footer-brand { font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); }
-.footer-email { font-size: 13px; color: var(--muted); }
-.footer-email a { color: var(--green); text-decoration: none; }
-
-@media (max-width: 860px) {
-  .magnet-grid { grid-template-columns: repeat(2, 1fr); }
-  .magnet-grid .card:nth-child(4), .magnet-grid .card:nth-child(5) { grid-column: auto; }
-}
-@media (max-width: 580px) {
-  .nav { padding: 0 20px; }
-  .nav-date { display: none; }
-  .hero { padding: 48px 24px 40px; }
-  .grid-wrap { padding: 0 20px 48px; }
-  .magnet-grid { grid-template-columns: 1fr; }
-  .magnet-grid .card:nth-child(4), .magnet-grid .card:nth-child(5) { grid-column: auto; }
-  .form-card, .success-card { padding: 36px 28px; }
-  .footer { flex-direction: column; gap: 10px; text-align: center; }
-  .conf-strip { padding: 32px 24px; }
-}
-@media (prefers-reduced-motion: reduce) { .card, .submit-btn, .form-wrap { transition: none !important; } }
+/* RESPONSIVE */
+@media(max-width:860px){.magnet-grid{grid-template-columns:repeat(2,1fr);}.magnet-grid .card:nth-child(4),.magnet-grid .card:nth-child(5){grid-column:auto;}}
+@media(max-width:580px){.nav{padding:0 20px;}.nav-date{display:none;}.hero{padding:48px 24px 40px;}.grid-wrap{padding:0 20px 48px;}.magnet-grid{grid-template-columns:1fr;}.magnet-grid .card:nth-child(4),.magnet-grid .card:nth-child(5){grid-column:auto;}.form-card,.success-card{padding:36px 28px;}.footer{flex-direction:column;gap:10px;text-align:center;}.conf-strip{padding:32px 24px;}}
+@media(prefers-reduced-motion:reduce){.card,.submit-btn,.form-wrap{transition:none!important;}}
 </style>
 </head>
 <body>
@@ -167,11 +159,7 @@ body { font-family: 'Work Sans', sans-serif; background: var(--cream); color: va
 <section class="hero">
   <div class="hero-tag"><span class="dot"></span> Free Resources · Before You Register</div>
   <h1 class="hero-title">Which one sounds<br><em>like you?</em></h1>
-  <p class="hero-body">
-    Before the conference, we built five honest guides around the real gaps young founders, 
-    professionals and organisations run into. Pick the one that hits closest to home — 
-    we'll send it straight to your inbox, no strings attached.
-  </p>
+  <p class="hero-body">Before the conference, we built five honest guides around the real gaps young founders, professionals and organisations run into. Pick the one that hits closest to home — we'll send it straight to your inbox, no strings attached.</p>
   <p class="hero-hint">One question. Five answers. Pick yours and we'll take it from there.</p>
 </section>
 
@@ -179,7 +167,6 @@ body { font-family: 'Work Sans', sans-serif; background: var(--cream); color: va
 
 <section class="grid-wrap">
   <p class="grid-label">Pick the one that hits closest to home</p>
-
   <div class="magnet-grid" id="magnetGrid">
 
     <div class="card" tabindex="0" role="button" aria-pressed="false"
@@ -189,7 +176,7 @@ body { font-family: 'Work Sans', sans-serif; background: var(--cream); color: va
       <span class="card-track t-biz">Founders &amp; Businesses</span>
       <h2 class="card-title">The Five-Year Mark</h2>
       <p class="card-pain"><strong>3 out of 5 youth-run businesses in Kenya don't make it past year three.</strong> Of the ones that survive, 80% don't make it to year five — and it's rarely because the founder didn't work hard enough.</p>
-      <button class="card-cta" tabindex="-1">This is me <span>→</span></button>
+      <button class="card-cta" tabindex="-1">This is me <span>&#8594;</span></button>
     </div>
 
     <div class="card" tabindex="0" role="button" aria-pressed="false"
@@ -199,7 +186,7 @@ body { font-family: 'Work Sans', sans-serif; background: var(--cream); color: va
       <span class="card-track t-biz">Founders &amp; Businesses</span>
       <h2 class="card-title">Why Funding Won't Fix It</h2>
       <p class="card-pain">Angel investors, accelerators and impact funds are watching Kenya right now. <strong>But what stops most founders from closing a round isn't their idea — it's that investors look under the hood and find there's no real engine running things.</strong></p>
-      <button class="card-cta" tabindex="-1">This is me <span>→</span></button>
+      <button class="card-cta" tabindex="-1">This is me <span>&#8594;</span></button>
     </div>
 
     <div class="card" tabindex="0" role="button" aria-pressed="false"
@@ -209,7 +196,7 @@ body { font-family: 'Work Sans', sans-serif; background: var(--cream); color: va
       <span class="card-track t-org">Organisations</span>
       <h2 class="card-title">Beyond the Grant</h2>
       <p class="card-pain">Youth-led organisations rarely fail because of vision — they fail because the structure behind the vision is thin. <strong>One donor. A founder who can't step back. No way to measure impact beyond stories and photos.</strong></p>
-      <button class="card-cta" tabindex="-1">This is me <span>→</span></button>
+      <button class="card-cta" tabindex="-1">This is me <span>&#8594;</span></button>
     </div>
 
     <div class="card" tabindex="0" role="button" aria-pressed="false"
@@ -219,7 +206,7 @@ body { font-family: 'Work Sans', sans-serif; background: var(--cream); color: va
       <span class="card-track t-pro">Young Professionals</span>
       <h2 class="card-title">Why Good Grades Only Aren't Getting You Hired</h2>
       <p class="card-pain"><strong>Kenyan employers say the gap is rarely technical — it's communication, initiative and workplace readiness.</strong> You've done everything right on paper. The doors still aren't opening the way they should.</p>
-      <button class="card-cta" tabindex="-1">This is me <span>→</span></button>
+      <button class="card-cta" tabindex="-1">This is me <span>&#8594;</span></button>
     </div>
 
     <div class="card" tabindex="0" role="button" aria-pressed="false"
@@ -229,27 +216,18 @@ body { font-family: 'Work Sans', sans-serif; background: var(--cream); color: va
       <span class="card-track t-pro">Young Professionals</span>
       <h2 class="card-title">The Mentor You Need</h2>
       <p class="card-pain">Most young professionals in Nairobi aren't short on ambition. What's missing is someone who's already walked the road being willing to walk it again with you. <strong>There's a ceiling on what you can figure out alone.</strong></p>
-      <button class="card-cta" tabindex="-1">This is me <span>→</span></button>
+      <button class="card-cta" tabindex="-1">This is me <span>&#8594;</span></button>
     </div>
 
   </div>
 </section>
 
 <section class="form-wrap" id="formWrap">
-
   <div class="form-card" id="formCard">
     <div class="form-eyebrow">One last thing</div>
-    <h2 class="form-title">
-      Where should we send<br>
-      <span class="form-magnet-name" id="magnetLabel">"The Five-Year Mark"</span>
-    </h2>
+    <h2 class="form-title">Where should we send<br><span class="form-magnet-name" id="magnetLabel">"The Five-Year Mark"</span></h2>
     <p class="form-sub">Drop your name and email and it goes straight to your inbox — no spam, just your guide and a few notes before the conference.</p>
-
-    <div class="form-error" id="formErr">
-      Something went wrong on our end. Try again, or reach us at
-      <a href="mailto:leadership360conference@gmail.com" style="color:#FFD0D0;">leadership360conference@gmail.com</a>.
-    </div>
-
+    <div class="form-error" id="formErr">Something went wrong on our end. Try again, or reach us at <a href="mailto:leadership360conference@gmail.com" style="color:#FFD0D0;">leadership360conference@gmail.com</a>.</div>
     <div class="field">
       <label for="fname">Your first name</label>
       <input type="text" id="fname" placeholder="e.g. Aisha" autocomplete="given-name">
@@ -262,30 +240,28 @@ body { font-family: 'Work Sans', sans-serif; background: var(--cream); color: va
     </div>
     <input type="hidden" id="hiddenMagnet" value="">
     <input type="hidden" id="hiddenMagnetId" value="">
-
     <button class="submit-btn" id="submitBtn" onclick="handleSubmit()">Send it to me</button>
     <p class="privacy">We'll only use your details to send your guide and updates about L360 Edition 6. Unsubscribe any time.</p>
   </div>
 
   <div class="success-card" id="successCard">
-    <div class="success-icon">🎉</div>
+    <div class="success-icon">&#127881;</div>
     <h2 class="success-title">It's on its way.</h2>
     <p class="success-body">Check your inbox — your guide should be there in a few minutes. Can't find it? Check your spam folder or <a href="mailto:leadership360conference@gmail.com" style="color:var(--gold);">drop us a line</a>.</p>
-    <a href="#" id="dlBackup" class="success-dl" download>Download directly ↓</a>
-    <a class="success-reg" onclick="window.open(CONFIG.conference.register,'_blank')">Ready for the next step? Register for L360 Edition 6 →</a>
+    <a href="#" id="dlBackup" class="success-dl" download>Download directly &#8595;</a>
+    <a class="success-reg" onclick="window.open(CONFIG.conference.register,'_blank')">Ready for the next step? Register for L360 Edition 6 &#8594;</a>
   </div>
-
 </section>
 
 <div class="conf-strip">
   <div class="conf-strip-label">Save the date</div>
-  <div class="conf-strip-title">Leadership 360° Edition 6</div>
+  <div class="conf-strip-title">Leadership 360&deg; Edition 6</div>
   <div class="conf-strip-dates">21st &amp; 22nd August 2026</div>
   <div class="conf-strip-venue"><span>CITAM Woodley</span> &middot; Nairobi, Kenya</div>
 </div>
 
 <footer class="footer">
-  <div class="footer-brand">KIBESCO &middot; Leadership 360° &middot; Edition 6</div>
+  <div class="footer-brand">KIBESCO &middot; Leadership 360&deg; &middot; Edition 6</div>
   <div class="footer-email">Questions? <a href="mailto:leadership360conference@gmail.com">leadership360conference@gmail.com</a></div>
 </footer>
 
@@ -317,51 +293,50 @@ body { font-family: 'Work Sans', sans-serif; background: var(--cream); color: va
       document.getElementById('submitBtn').disabled = false;
       document.getElementById('submitBtn').textContent = 'Send it to me';
       wrap.classList.add('show');
-      setTimeout(() => wrap.scrollIntoView({ behavior:'smooth', block:'center' }), 80);
+      setTimeout(function(){ wrap.scrollIntoView({ behavior:'smooth', block:'center' }); }, 80);
     } else {
       wrap.classList.remove('show');
     }
   }
 
   function validate() {
-    let ok = true;
-    const name = document.getElementById('fname').value.trim();
-    const email = document.getElementById('femail').value.trim();
-    const ne = document.getElementById('nameErr');
-    const ee = document.getElementById('emailErr');
+    var ok = true;
+    var name = document.getElementById('fname').value.trim();
+    var email = document.getElementById('femail').value.trim();
+    var ne = document.getElementById('nameErr');
+    var ee = document.getElementById('emailErr');
     ne.classList.toggle('show', !name); if (!name) ok = false;
-    const ev = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    var ev = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
     ee.classList.toggle('show', !ev); if (!ev) ok = false;
     return ok;
   }
 
-  async function handleSubmit() {
+  function handleSubmit() {
     if (!validate()) return;
-    const btn = document.getElementById('submitBtn');
+    var btn = document.getElementById('submitBtn');
     btn.disabled = true;
     btn.textContent = 'Sending…';
-    const name = document.getElementById('fname').value.trim();
-    const email = document.getElementById('femail').value.trim();
-    const magnet = document.getElementById('hiddenMagnet').value;
-    const id = document.getElementById('hiddenMagnetId').value;
-    const pdfLink = CONFIG.pdfLinks[id] || '#';
-    try {
-      await emailjs.send(CONFIG.emailJS.serviceID, CONFIG.emailJS.templateID, {
-        to_name: name, to_email: email, magnet_name: magnet, pdf_link: pdfLink,
-        conf_dates: CONFIG.conference.dates, conf_venue: CONFIG.conference.venue,
-        register_link: CONFIG.conference.register
-      });
+    var name = document.getElementById('fname').value.trim();
+    var email = document.getElementById('femail').value.trim();
+    var magnet = document.getElementById('hiddenMagnet').value;
+    var id = document.getElementById('hiddenMagnetId').value;
+    var pdfLink = CONFIG.pdfLinks[id] || '#';
+    emailjs.send(CONFIG.emailJS.serviceID, CONFIG.emailJS.templateID, {
+      to_name: name, to_email: email, magnet_name: magnet, pdf_link: pdfLink,
+      conf_dates: CONFIG.conference.dates, conf_venue: CONFIG.conference.venue,
+      register_link: CONFIG.conference.register
+    }).then(function() {
       document.getElementById('formCard').style.display = 'none';
       document.getElementById('successCard').classList.add('show');
       document.getElementById('dlBackup').href = pdfLink;
-    } catch(err) {
+    }).catch(function(err) {
       console.error(err);
       document.getElementById('formErr').classList.add('show');
       btn.disabled = false;
       btn.textContent = 'Try again';
-    }
+    });
   }
-<\/script>
+</script>
 
 </body>
 </html>
